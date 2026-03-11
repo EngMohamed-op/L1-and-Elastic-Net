@@ -2,7 +2,7 @@
 # 🏥 Insurance Cost Prediction — Lasso Regression (L1)-Elastic-net
 
 ## Project Overview
-This project applies **Lasso Regression** to predict individual
+This project applies **Lasso Regression** and Elastic net to predict individual
 medical insurance expenses based on personal attributes.
 
 Built as part of the **Mini Project: Regression Algorithms Exploration**.
